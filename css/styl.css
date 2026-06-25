@@ -1,0 +1,153 @@
+/* Selector Universal */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Selector Element */
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg,#ff7b00,#ffae42);
+    color:white;
+    text-align:center;
+    padding: 40px;
+}
+header img{
+    width: 1200px;
+    height: 800px;
+
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+/* Navigasi */
+nav{
+    background:#333;
+    position:sticky;
+    top:0;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:0 10px;
+}
+
+nav ul li a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+}
+
+/* Selector Pseudo Class */
+nav ul li a:hover{
+    background:#ff7b00;
+    border-radius:5px;
+}
+
+/* Layout Grid */
+.container{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+    padding:30px;
+}
+
+/* Selector Class */
+.card{
+    background:white;
+    padding:20px;
+    border:2px solid #ddd;
+    border-radius:10px;
+
+    /* Box Model */
+    margin:10px 0;
+}
+
+/* Judul Section */
+h2{
+    color:#ff7b00;
+    margin-bottom:15px;
+}
+
+/* Grid Menu */
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+/* Kartu Menu */
+.menu-card{
+    background:white;
+    border:2px solid #ffae42;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+
+    transition:0.3s;
+}
+
+/* Hover */
+.menu-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.menu-card h3{
+    color:#ff7b00;
+    margin-bottom:10px;
+}
+
+.menu-card p{
+    margin-bottom:10px;
+}
+
+.menu-card span{
+    font-weight:bold;
+    color:#333;
+}
+
+/* Selector ID */
+#kontak p{
+    margin:8px 0;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    header{
+        padding:25px;
+    }
+
+}
